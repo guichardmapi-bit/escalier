@@ -2,18 +2,20 @@
 
 ## Principe retenu
 
-L'escalier est placé dans le **coin rentrant du « L », côté inférieur droit de la pièce principale**, commun aux deux étages :
+Escalier **en spirale (colimaçon), diamètre 1,50 m**, placé dans le **coin supérieur gauche de la pièce principale, à gauche de la fenêtre**, zone commune aux deux étages :
 
-- **Étage 1** (`plan_etage1_annote.png`) : départ de l'escalier en trait plein vert, le long du mur droit et du mur du bas de la pièce principale (encombrement en L d'environ 2,20 m × 2,20 m, volée de 1,00 m de large).
-- **Étage 2** (`plan_etage2_annote.png`) : trémie en pointillés verts, exactement à la verticale du départ, dans le coin correspondant de la chambre.
+- **Étage 1** (`plan_etage1_annote.png`) : départ de l'escalier spirale en trait plein vert.
+- **Étage 2** (`plan_etage2_annote.png`) : trémie en pointillés verts, exactement à la verticale, dans le coin correspondant de la chambre.
+
+Encombrement au sol : cercle de Ø 1,50 m (~1,77 m²), contre ~4,8 m² pour l'escalier en L écarté précédemment.
 
 ## Pourquoi cet emplacement
 
-1. C'est la seule zone présente à l'identique aux deux niveaux (superposition des étages confirmée par la vue extérieure) : la trémie de l'étage 2 tombe ainsi dans la pièce du dessous.
-2. Il dégage l'unique fenêtre de chaque étage, située sur le mur de façade (haut des plans).
-3. Il préserve la surface utile du salon (étage 1) et de la chambre (étage 2).
+1. Zone présente à l'identique aux deux niveaux (superposition confirmée par la vue extérieure) : la trémie tombe dans la pièce du dessous.
+2. À gauche de l'unique fenêtre de chaque étage (mur de façade, haut des plans) : la baie reste totalement dégagée.
+3. Le reste de la pièce (salon à l'étage 1, chambre à l'étage 2) est entièrement libéré.
 
 ## Fichiers
 
-- `plan_etage1_annote.png` — plan de l'étage 1 avec l'emplacement de l'escalier (départ).
+- `plan_etage1_annote.png` — plan de l'étage 1 avec l'escalier spirale (départ).
 - `plan_etage2_annote.png` — plan de l'étage 2 avec la trémie (arrivée).

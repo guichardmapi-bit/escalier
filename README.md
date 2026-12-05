@@ -2,12 +2,12 @@
 
 ## Principe retenu
 
-Escalier **en spirale (colimaçon), diamètre 1,50 m**, placé dans le **coin supérieur gauche de la pièce principale, à gauche de la fenêtre**, zone commune aux deux étages :
+Escalier **en spirale (colimaçon), diamètre 1,20 m**, placé dans le **coin supérieur gauche de la pièce principale, à gauche de la fenêtre**, zone commune aux deux étages :
 
 - **Étage 1** (`plan_etage1_annote.png`) : départ de l'escalier spirale en trait plein vert.
 - **Étage 2** (`plan_etage2_annote.png`) : trémie en pointillés verts, exactement à la verticale, dans le coin correspondant de la chambre.
 
-Encombrement au sol : cercle de Ø 1,50 m (~1,77 m²), contre ~4,8 m² pour l'escalier en L écarté précédemment.
+Encombrement au sol : cercle de Ø 1,20 m (~1,13 m²), contre ~4,8 m² pour l'escalier en L écarté précédemment.
 
 ## Pourquoi cet emplacement
 
